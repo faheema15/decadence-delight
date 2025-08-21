@@ -1,0 +1,459 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Bacasime Antique', serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #faf8f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    min-height: 80px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-family: 'Bad Script', cursive;
+    color: #8B4513;
+    font-size: 2rem;
+    margin: 0;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #8B4513;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 1.1rem;
+}
+
+.nav-menu a:hover {
+    color: #D2691E;
+}
+
+.nav-menu a.active {
+    color: #D2691E; 
+    font-weight: 600;
+    position: relative;
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+}
+
+.nav-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: #8B4513;
+    transition: 0.3s;
+}
+
+
+/* Main content */
+main {
+    margin-top: 80px;
+}
+
+/* About Hero Section */
+.about-hero {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #faf8f5 0%, #f5f2ed 100%);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-text h2 {
+    font-family: 'Bacasime Antique', serif;
+    color: #8B4513;
+    font-size: 2.2rem;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    background-color: #8B4513;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #A0522D;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+.btn-secondary {
+    background-color: #D2691E;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #FF8C00;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(210, 105, 30, 0.3);
+}
+
+/* Our Story Section */
+.our-story {
+    padding: 80px 0;
+    background: white;
+}
+
+.section-title {
+    font-family: 'Bad Script', cursive;
+    color: #8B4513;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.story-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.story-text p {
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+/* Values Section */
+.values {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #faf8f5 0%, #f5f2ed 100%);
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.value-card {
+    text-align: center;
+    padding: 40px 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(139, 69, 19, 0.2);
+}
+
+.value-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    color: #8B4513;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    font-family: 'Bacasime Antique', serif;
+}
+
+.value-card p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Specialties Section */
+.specialties {
+    padding: 80px 0;
+    background: white;
+}
+
+.specialties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.specialty-item {
+    padding: 30px;
+    background: #f8f6f3;
+    border-radius: 10px;
+    border-left: 5px solid #8B4513;
+    transition: all 0.3s ease;
+}
+
+.specialty-item:hover {
+    background: #f0ede8;
+    transform: translateX(10px);
+}
+
+.specialty-item h3 {
+    color: #8B4513;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-family: 'Bacasime Antique', serif;
+}
+
+.specialty-item p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* CTA Section */
+.cta {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #8B4513, #D2691E);
+    text-align: center;
+    color: white;
+}
+
+.cta h3 {
+    font-family: 'Goudy Bookletter 1911', serif;
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    line-height: 1.4;
+}
+
+.cta .btn-secondary {
+    background-color: white;
+    color: #8B4513;
+}
+
+.cta .btn-secondary:hover {
+    background-color: #f8f8f8;
+    color: #A0522D;
+}
+
+/* Footer */
+.footer {
+    background: #f8f4f0;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.social-info, .contact-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.footer p {
+    color: #666;
+    margin: 0;
+}
+
+.footer a {
+    color: #8B4513;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .about-text {
+        order: -1;
+    }
+    
+    .about-text p {
+        text-align: center;
+    }
+    
+    .story-text p {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: white;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 50px 0;
+        transition: left 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-toggle {
+        display: flex;
+    }
+    
+    .brand-name {
+        font-size: 1.5rem;
+    }
+    
+    .about-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .specialties-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .cta h3 {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .about-hero {
+        padding: 40px 0;
+    }
+    
+    .about-text h2 {
+        font-size: 1.5rem;
+    }
+    
+    .btn {
+        padding: 12px 25px;
+        font-size: 0.8rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .value-card {
+        padding: 30px 20px;
+    }
+    
+    .specialty-item {
+        padding: 20px;
+    }
+    
+    .cta h3 {
+        font-size: 1.4rem;
+    }
+    
+    .our-story, .values, .specialties {
+        padding: 60px 0;
+    }
+}

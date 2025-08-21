@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decadence Delight - Home</title>
+    <link rel="icon" href="images/icon.png">
+    <link rel="stylesheet" href="home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bacasime+Antique:wght@400&family=Bad+Script:wght@400&family=Allison:wght@400&family=Goudy+Bookletter+1911:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/icon.png" alt="Decadence Delight Logo">
+            </div>
+            <h1 class="brand-name">Decadence Delight</h1>
+            <nav class="nav">
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="Home.html" class="active">Home</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                    <li><a href="About.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-image">
+                        <img src="images/2f6a024d-dcf2-4460-9f35-c954ebb591b2.jpg" alt="Beautiful strawberry cake">
+                    </div>
+                    <div class="hero-text">
+                        <h2>Indulge in Unforgettable Moments: Elevate Your Celebrations with Exquisite Cakes from Decadence Delight</h2>
+                        <a href="https://www.instagram.com/direct/t/17842339482054090/" target="_blank" class="btn btn-primary">ORDER NOW!</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">More reasons to love us!</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌟</div>
+                        <h3>Unmatched quality</h3>
+                        <p>Made with freshest and finest ingredients</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👩‍🍳</div>
+                        <h3>Passionately crafted</h3>
+                        <p>Handcrafted in small batches</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌿</div>
+                        <h3>No artificial flavours</h3>
+                        <p>No added agents and preservatives</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Creative variety</h3>
+                        <p>From classic favourites to innovative creations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brownie Section -->
+        <section class="brownie-section">
+            <div class="container">
+                <div class="brownie-content">
+                    <div class="brownie-image">
+                        <img src="images/BrownieStack-24Brownies.jpg" alt="Delicious brownie tower">
+                    </div>
+                    <div class="brownie-text">
+                        <h2>Build your own Brownie Tower from our tantalizing array of brownie varieties!</h2>
+                        <p>Explore the fudgy goodness of our signature brownies, baked to perfection with premium homemade ingredients</p>
+                        <a href="Menu.html" class="btn btn-secondary">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sweet Sentiments Section -->
+        <section class="sentiments">
+            <div class="container">
+                <h2 class="sentiment-title">Sweet sentiments</h2>
+                <p class="sentiment-text">Whether it's a birthday, anniversary, or simply to show appreciation, a beautifully crafted cake is sure to bring smiles and warm hearts, creating memories that last a lifetime</p>
+            </div>
+        </section>
+
+        <!-- New Treat Box Section -->
+        <section class="treat-box">
+            <div class="container">
+                <div class="new-badge">New</div>
+                <div class="treat-images">
+                    <div class="treat-image">
+                        <img src="images/t11.jpg" alt="Valentine's Day treat box">
+                    </div>
+                    <div class="treat-image">
+                        <img src="images/treatbox2.jpg" alt="Chocolate treat box">
+                    </div>
+                    <div class="treat-image">
+                        <img src="images/treatbox3.jpg" alt="Pink themed treat box">
+                    </div>
+                </div>
+                <h2>Create your own personalized treat box filled with love and handpicked delights!</h2>
+                <p>Explore our menu to curate a customized treat box</p>
+                <a href="Menu.html" class="btn btn-secondary">Explore</a>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta">
+            <div class="container">
+                <h3>Discover Love at First Bite with Decadence Delight's Irresistible Cakes</h3>
+                <a href="https://www.instagram.com/direct/t/17842339482054090/" target="_blank" class="btn btn-primary">Order now!</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="social-info">
+                    <img src="images/instagram-icon.png" alt="Instagram">
+                    <p>Follow us on Instagram: <a href="https://www.instagram.com/decadence_delight/" target="_blank">decadence_delight</a></p>
+                </div>
+                <div class="contact-info">
+                    <img src="images/email-icon.png" alt="Email">
+                    <p>Write to us at: writeto.larabakes@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
